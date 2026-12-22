@@ -2,7 +2,7 @@
 
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0D1117,55:1F6FEB,100:39C5CF&height=220&section=header&text=Tharun%20Guru%20Karthic&fontSize=50&fontColor=FFFFFF&fontAlignY=36&desc=Software%20Developer%20%C2%B7%20AI%20%26%20Machine%20Learning&descSize=18&descAlignY=56&animation=fadeIn" width="100%" alt="Tharun Guru Karthic — Software Developer · AI & Machine Learning"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0D1117,55:1F6FEB,100:39C5CF&height=220&section=header&text=Tharun%20Guru%20Karthic&fontSize=50&fontColor=FFFFFF&fontAlignY=36&desc=Software%20Developer%20%C2%B7%20AI%20and%20Machine%20Learning&descSize=18&descAlignY=56&animation=fadeIn" width="100%" alt="Tharun Guru Karthic — Software Developer · AI & Machine Learning"/>
 
 <a href="https://github.com/Tharungk2005">
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=21&duration=3200&pause=900&color=58A6FF&center=true&vCenter=true&width=640&height=48&lines=Building+RAG+systems+over+real-world+documents;Streaming+ML+pipelines+with+Kafka+%26+Spark;Risk-adaptive+security+systems+in+Python;Exploring+quantum+machine+learning" alt="Typing introduction"/>
