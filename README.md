@@ -256,10 +256,6 @@ flowchart LR
       <a href="https://github.com/Tharungk2005?tab=achievements&achievement=quickdraw"><img src="https://github.githubassets.com/images/modules/profile/achievements/quickdraw-default.png" width="88" alt="Quickdraw achievement"/></a><br/>
       <b>Quickdraw</b><br/><sub>Issue resolved within 5 minutes</sub>
     </td>
-    <td align="center" width="150">
-      <a href="https://github.com/Tharungk2005?tab=achievements&achievement=yolo"><img src="https://github.githubassets.com/images/modules/profile/achievements/yolo-default.png" width="88" alt="YOLO achievement"/></a><br/>
-      <b>YOLO</b><br/><sub>Merged a pull request without review</sub>
-    </td>
   </tr>
 </table>
 
